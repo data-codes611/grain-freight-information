@@ -1,0 +1,11 @@
+{
+  "file": "locks27_coordinate.json",
+  "source_url": "https://www.mvs.usace.army.mil/Portals/54/docs/recreation/rivers/MasterPlan/2015MasterPlan/Rivers%20Project%20Master%20Plan%202015%20-%20Pool%2027%20Maps.pdf",
+  "source_description": "Pool 27 access inventory, index 118, Locks 27 and Administration Area; original plan states NAD 1983 UTM Zone 15 North",
+  "source_crs": "EPSG:26915",
+  "easting": 745223,
+  "northing": 4287568,
+  "longitude": -90.18006795075148,
+  "latitude": 38.70276547924427,
+  "output_crs": "EPSG:4326"
+}

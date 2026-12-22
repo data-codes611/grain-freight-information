@@ -1,0 +1,111 @@
+mode,horizon,family,parameter,validation_loss,selected
+pooled,1,hgb,7.0,0.1554861120610269,True
+pooled,1,hgb,15.0,0.15564436755035588,False
+pooled,1,ridge,0.1,0.16090284988952053,False
+pooled,1,ridge,10.0,0.1550215819552351,False
+pooled,1,ridge,1000.0,0.14974920832636687,True
+pooled,3,hgb,7.0,0.2526525391008619,True
+pooled,3,hgb,15.0,0.2548162961927086,False
+pooled,3,ridge,0.1,0.2646082790271449,False
+pooled,3,ridge,10.0,0.25163801682132764,False
+pooled,3,ridge,1000.0,0.22838683989291117,True
+Cairo-Memphis,1,hgb,7.0,0.15117838976325446,True
+Cairo-Memphis,1,hgb,15.0,0.1518568827532334,False
+Cairo-Memphis,1,ridge,0.1,0.15649011750363087,False
+Cairo-Memphis,1,ridge,10.0,0.1506386620108638,False
+Cairo-Memphis,1,ridge,1000.0,0.1455975593459605,True
+Cairo-Memphis,3,hgb,7.0,0.24238330334401936,True
+Cairo-Memphis,3,hgb,15.0,0.24251671030398478,False
+Cairo-Memphis,3,ridge,0.1,0.2545171897146924,False
+Cairo-Memphis,3,ridge,10.0,0.24052540157260893,False
+Cairo-Memphis,3,ridge,1000.0,0.21608493276729812,True
+Cincinnati,1,hgb,7.0,0.14994878122279703,True
+Cincinnati,1,hgb,15.0,0.15169205985685347,False
+Cincinnati,1,ridge,0.1,0.15607533143185914,False
+Cincinnati,1,ridge,10.0,0.14967086077860414,False
+Cincinnati,1,ridge,1000.0,0.1447044896455807,True
+Cincinnati,3,hgb,7.0,0.24035364898189812,False
+Cincinnati,3,hgb,15.0,0.23838474423818168,True
+Cincinnati,3,ridge,0.1,0.26051599148449944,False
+Cincinnati,3,ridge,10.0,0.24474809833066746,False
+Cincinnati,3,ridge,1000.0,0.21832145206131504,True
+Lower Illinois,1,hgb,7.0,0.16006741287895446,False
+Lower Illinois,1,hgb,15.0,0.15976673304616348,True
+Lower Illinois,1,ridge,0.1,0.16734669960999732,False
+Lower Illinois,1,ridge,10.0,0.1594246309822172,False
+Lower Illinois,1,ridge,1000.0,0.15427924595093534,True
+Lower Illinois,3,hgb,7.0,0.25274661565552203,True
+Lower Illinois,3,hgb,15.0,0.255926546051491,False
+Lower Illinois,3,ridge,0.1,0.27006011060967483,False
+Lower Illinois,3,ridge,10.0,0.25472352944275567,False
+Lower Illinois,3,ridge,1000.0,0.2341834768231799,True
+Mid-Mississippi,1,hgb,7.0,0.15588885008340164,False
+Mid-Mississippi,1,hgb,15.0,0.15456486991698595,True
+Mid-Mississippi,1,ridge,0.1,0.16455006066821098,False
+Mid-Mississippi,1,ridge,10.0,0.15811070904678426,False
+Mid-Mississippi,1,ridge,1000.0,0.1526548850251016,True
+Mid-Mississippi,3,hgb,7.0,0.2621423265666498,True
+Mid-Mississippi,3,hgb,15.0,0.26296096839892014,False
+Mid-Mississippi,3,ridge,0.1,0.2739020655819303,False
+Mid-Mississippi,3,ridge,10.0,0.2578920250344887,False
+Mid-Mississippi,3,ridge,1000.0,0.23568265787133977,True
+St. Louis,1,hgb,7.0,0.1508448092255229,True
+St. Louis,1,hgb,15.0,0.1510355351542919,False
+St. Louis,1,ridge,0.1,0.15691069436592453,False
+St. Louis,1,ridge,10.0,0.15011241381670232,False
+St. Louis,1,ridge,1000.0,0.14659405417075688,True
+St. Louis,3,hgb,7.0,0.2481982502793605,False
+St. Louis,3,hgb,15.0,0.24097056322301144,True
+St. Louis,3,ridge,0.1,0.25483334169751237,False
+St. Louis,3,ridge,10.0,0.23970898292377796,False
+St. Louis,3,ridge,1000.0,0.22335054528414244,True
+Twin Cities,1,hgb,7.0,0.15995863607427924,False
+Twin Cities,1,hgb,15.0,0.15985856059703524,True
+Twin Cities,1,ridge,0.1,0.16504252395357105,False
+Twin Cities,1,ridge,10.0,0.15855380187785642,False
+Twin Cities,1,ridge,1000.0,0.1551696656073041,True
+Twin Cities,3,hgb,7.0,0.2613187472862084,True
+Twin Cities,3,hgb,15.0,0.26442187222599245,False
+Twin Cities,3,ridge,0.1,0.2743508472178732,False
+Twin Cities,3,ridge,10.0,0.2590083633522312,False
+Twin Cities,3,ridge,1000.0,0.23609291740203017,True
+curve,1,hgb,7.0,0.15253722901077296,True
+curve,1,hgb,15.0,0.15564815666330767,False
+curve,1,ridge,0.1,0.15007165021372404,True
+curve,1,ridge,10.0,0.15017190783143036,False
+curve,1,ridge,1000.0,0.15149164069749782,False
+curve,3,hgb,7.0,0.2370118630430858,True
+curve,3,hgb,15.0,0.23880948796386442,False
+curve,3,ridge,0.1,0.24280571819065244,False
+curve,3,ridge,10.0,0.23983334871209605,False
+curve,3,ridge,1000.0,0.2245292672920324,True
+spread,1,hgb,7.0,15.419542638002952,True
+spread,1,hgb,15.0,15.429671554746959,False
+spread,1,ridge,0.1,15.182786459304388,False
+spread,1,ridge,10.0,15.17446999146497,True
+spread,1,ridge,1000.0,15.291956226264382,False
+spread,3,hgb,7.0,15.156049991837298,False
+spread,3,hgb,15.0,14.99216938465791,True
+spread,3,ridge,0.1,14.708660143620207,True
+spread,3,ridge,10.0,14.712621901312133,False
+spread,3,ridge,1000.0,15.116015462852047,False
+fixed_spread,1,hgb,7.0,15.419542638002952,True
+fixed_spread,1,hgb,15.0,15.429671554746959,False
+fixed_spread,1,ridge,0.1,15.182786459304388,False
+fixed_spread,1,ridge,10.0,15.17446999146497,False
+fixed_spread,1,ridge,1000.0,15.291956226264382,True
+fixed_spread,3,hgb,7.0,15.156049991837298,True
+fixed_spread,3,hgb,15.0,14.99216938465791,False
+fixed_spread,3,ridge,0.1,14.708660143620207,False
+fixed_spread,3,ridge,10.0,14.712621901312133,False
+fixed_spread,3,ridge,1000.0,15.116015462852047,True
+cost_basis,1,hgb,7.0,15.46490324161818,True
+cost_basis,1,hgb,15.0,15.543863421666943,False
+cost_basis,1,ridge,0.1,15.253931518675149,False
+cost_basis,1,ridge,10.0,15.250959072060105,False
+cost_basis,1,ridge,1000.0,15.243887605829645,True
+cost_basis,3,hgb,7.0,14.996794251104628,False
+cost_basis,3,hgb,15.0,14.978867636137906,True
+cost_basis,3,ridge,0.1,14.769647446865598,False
+cost_basis,3,ridge,10.0,14.750453574622789,True
+cost_basis,3,ridge,1000.0,14.99103370746663,False

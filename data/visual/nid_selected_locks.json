@@ -1,0 +1,87 @@
+{
+  "displayFieldName": "NAME",
+  "fieldAliases": {
+    "NIDID": "NIDID",
+    "NAME": "NAME",
+    "LATITUDE": "LATITUDE",
+    "LONGITUDE": "LONGITUDE",
+    "RIVER_OR_STREAM": "RIVER_OR_STREAM"
+  },
+  "fields": [
+    {
+      "name": "NIDID",
+      "type": "esriFieldTypeString",
+      "alias": "NIDID",
+      "length": 8
+    },
+    {
+      "name": "NAME",
+      "type": "esriFieldTypeString",
+      "alias": "NAME",
+      "length": 255
+    },
+    {
+      "name": "LATITUDE",
+      "type": "esriFieldTypeDouble",
+      "alias": "LATITUDE"
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "esriFieldTypeDouble",
+      "alias": "LONGITUDE"
+    },
+    {
+      "name": "RIVER_OR_STREAM",
+      "type": "esriFieldTypeString",
+      "alias": "RIVER_OR_STREAM",
+      "length": 255
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "NIDID": "IL50745",
+        "NAME": "Olmsted Locks and Dam",
+        "LATITUDE": 37.18342116,
+        "LONGITUDE": -89.0634482,
+        "RIVER_OR_STREAM": "Ohio River"
+      }
+    },
+    {
+      "attributes": {
+        "NIDID": "AR00161",
+        "NAME": "Norrell Lock and Dam",
+        "LATITUDE": 34.01929854,
+        "LONGITUDE": -91.19435632,
+        "RIVER_OR_STREAM": "Arkansas River"
+      }
+    },
+    {
+      "attributes": {
+        "NIDID": "AR00004",
+        "NAME": "Lake Norrell Dam",
+        "LATITUDE": 34.71833333,
+        "LONGITUDE": -92.645,
+        "RIVER_OR_STREAM": "Brushy Creek"
+      }
+    },
+    {
+      "attributes": {
+        "NIDID": "MN00869",
+        "NAME": "Olmsted County Rd 10",
+        "LATITUDE": 43.89311,
+        "LONGITUDE": -92.16917,
+        "RIVER_OR_STREAM": "Lynch Creek-TR"
+      }
+    },
+    {
+      "attributes": {
+        "NIDID": "NY13305",
+        "NAME": "Olmstedville Pond Dam",
+        "LATITUDE": 43.77277778,
+        "LONGITUDE": -73.93333333,
+        "RIVER_OR_STREAM": "Trout Creek"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "colors": [
+    "#432072",
+    "#3d4586",
+    "#365c8d",
+    "#2d6e8e",
+    "#239f87",
+    "#49c06c",
+    "#68ca5b",
+    "#97d83d",
+    "#d4e123",
+    "#f3e524"
+  ],
+  "method": "Median RGB in 9 by 9 pixel patches at each swatch centre; printed hex labels do not match the swatches",
+  "reference_sha256": "5c356a6fc1cd4ad9a69121055568a26513ebadecc0bb2b4f8879e5e6e4cc18bf"
+}

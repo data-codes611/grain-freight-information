@@ -1,0 +1,14 @@
+{
+  "5": {
+    "six_market_rows": 10269,
+    "exact_dataframe_equality": true
+  },
+  "12": {
+    "six_market_rows": 10269,
+    "exact_dataframe_equality": true
+  },
+  "19": {
+    "six_market_rows": 10269,
+    "exact_dataframe_equality": true
+  }
+}

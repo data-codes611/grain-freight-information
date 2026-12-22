@@ -1,0 +1,40 @@
+{
+  "archived_spot_forward_comparisons": 9,
+  "all_within_display_rounding": true,
+  "legacy_ohio_overlap": [
+    {
+      "dataset": "deqi-uken",
+      "paired": 1192,
+      "identical": 1030,
+      "fraction_identical": 0.8640939597315436,
+      "max_difference": 50.0
+    },
+    {
+      "dataset": "svms-9yya",
+      "paired": 1196,
+      "identical": 1109,
+      "fraction_identical": 0.927257525083612,
+      "max_difference": 3000.0
+    },
+    {
+      "dataset": "uuhv-5etw",
+      "paired": 1197,
+      "identical": 1131,
+      "fraction_identical": 0.9448621553884712,
+      "max_difference": 129.9126
+    }
+  ],
+  "tariff_issue": {
+    "dataset_metadata_lower_ohio": 4.46,
+    "archived_2022_map_lower_ohio": 4.04,
+    "source": "GTR10132022.pdf, p.11",
+    "effect": "V1 retained. V2 uses the six assessments in 2025/2026 Table 9, with Cincinnati/Ohio 4.69, excluding the legacy Lower Ohio conversion."
+  },
+  "specific_legacy_anomaly": {
+    "date": "2012-02-28",
+    "dataset": "svms-9yya",
+    "Cincinnati": 342,
+    "Lower_Ohio": 3342,
+    "status": "not silently corrected; all raw records and v1 outputs retained"
+  }
+}

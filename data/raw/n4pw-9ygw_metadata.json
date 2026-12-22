@@ -1,0 +1,603 @@
+{
+  "id" : "n4pw-9ygw",
+  "name" : "Downbound Barge Grain Movements (Tons)",
+  "assetType" : "dataset",
+  "attribution" : "U.S. Army Corps of Engineers",
+  "attributionLink" : "https://corpslocks.usace.army.mil/lpwb/f?p=121:1:1",
+  "averageRating" : 0,
+  "category" : "Barge",
+  "createdAt" : 1540319232,
+  "description" : "The Mississippi River (north of St. Louis, MO) and its tributaries (e.g., the Arkansas River, Illinois River, Ohio River, etc.) make use of a series of locks and dams to bring traffic up and down the waterways. Grain generally flows south from the relatively production-rich areas of the Midwest to export ports in Louisiana and feed markets in the southeast.\n\nThis dataset provides weekly information on the amount (in tons), location, and commodity of barged grain transiting the following three major points: (1) the last lock on the Mississippi, Mississippi Locks 27 (called \"Miss Locks 27\" in the dataset), which captures downbound traffic from the Upper Mississippi and Missouri Rivers; (2) the last lock on the Ohio River, Olmsted Locks and Dam (called \"Ohio Olmstead\" in the dataset), which captures any downbound traffic on the Ohio and Tennessee Rivers; and (3) the last lock on the Arkansas River, Arkansas River Lock and Dam 1 (called \"Ark Lock 1\" in the dataset).\n\nOhio Olmsted locks replaced Ohio Locks 52 beginning in November 2018.\n\nCommodities include \"corn,\" \"soybeans,\" \"wheat,\" and \"other\" (oats, barley, sorghum, and rye).\n\nCombined, these three locks give a sense of barge grain traffic (by commodity) on the Mississippi--since grain shipments heading south from the Upper Mississippi River, Illinois River, Ohio River, and Arkansas River are captured. Note, however, that this data does not include all grain barge movements on the Mississippi Rover System, as some grain originates on the Mississippi below the locking portion (south of St. Louis, MO). Grain traffic originating below Lock 27 on the Mississippi is about 10 to 30 percent of total downbound grain shipments, which varies year to year.\n\nA similar dataset, \"Upbound and Downbound Loaded and Empty Barge Movements (Count),\" contains information on the count of grain barges moving down the locking system (https://agtransport.usda.gov/d/w6ip-grsn) versus this dataset that shows tonnages.\n\nData is collected weekly from the U.S. Army Corps of Engineers' Lock Performance Monitoring System.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "domainCName" : "agtransport.usda.gov",
+  "downloadCount" : 54807,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1559321061,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 31608711,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1559321065,
+  "publicationGroup" : 15608410,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1796922540,
+  "rowsUpdatedBy" : "aiqt-4thn",
+  "tableId" : 16235189,
+  "totalTimesRated" : 0,
+  "viewCount" : 55327,
+  "viewLastModified" : 1796922534,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1636572669,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 4218644,
+    "submissionObject" : "revision",
+    "submissionOutcome" : "update_published_asset",
+    "submittedAt" : 1636572386,
+    "targetAudience" : "public",
+    "workflowId" : 531,
+    "reviewer" : {
+      "id" : "aiqt-4thn",
+      "displayName" : "Jesse Gastelle"
+    },
+    "submissionDetails" : {
+      "id" : 177
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1636572694,
+      "failureCount" : 1,
+      "startedAt" : 1636572694,
+      "status" : "failure"
+    },
+    "submitter" : {
+      "id" : "aiqt-4thn",
+      "displayName" : "Jesse Gastelle"
+    }
+  }, {
+    "reviewedAt" : 1559762482,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 641594,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1559762471,
+    "targetAudience" : "public",
+    "workflowId" : 531,
+    "reviewer" : {
+      "id" : "aiqt-4thn",
+      "displayName" : "Jesse Gastelle"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1559762483,
+      "failureCount" : 0,
+      "startedAt" : 1559762482,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "aiqt-4thn",
+      "displayName" : "Jesse Gastelle"
+    }
+  }, {
+    "message" : "The `strict_permissions` flag must be on to enable internal approvals.",
+    "state" : "unsubmittable",
+    "targetAudience" : "internal",
+    "workflowId" : 4623
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 410956123,
+    "name" : "Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "Week ending date, ranging from 2003 to the present.",
+    "fieldName" : "date",
+    "position" : 2,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 70892034,
+    "cachedContents" : {
+      "largest" : "2026-12-05T00:00:00.000",
+      "non_null" : "26620",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2015-05-09T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2019-09-28T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2016-07-02T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2022-03-12T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2021-09-11T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2024-12-14T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2021-05-15T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2025-09-06T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2020-05-30T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2014-10-11T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2016-08-27T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2023-03-11T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2018-02-17T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2014-11-01T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2025-11-15T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2021-01-02T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2018-03-24T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2019-12-28T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2021-11-06T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2022-11-12T00:00:00.000",
+        "count" : "28"
+      } ],
+      "not_null" : "20988",
+      "smallest" : "2003-01-04T00:00:00.000",
+      "count" : "26620",
+      "cardinality" : "26620"
+    },
+    "format" : {
+      "view" : "date"
+    }
+  }, {
+    "id" : 410956136,
+    "name" : "Week",
+    "dataTypeName" : "number",
+    "description" : "Week number calculated from the reported week ending date (Date field). Week 1 is the first week of the year with a week ending date falling on or after January 4. In other words, it is the first reported week of data which includes four days in the new year. Values range from 1 to 52 or 53, depending on the year.",
+    "fieldName" : "week",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 81714290,
+    "cachedContents" : {
+      "largest" : "53",
+      "non_null" : "26620",
+      "null" : "0",
+      "top" : [ {
+        "item" : "20",
+        "count" : "512"
+      }, {
+        "item" : "18",
+        "count" : "512"
+      }, {
+        "item" : "6",
+        "count" : "512"
+      }, {
+        "item" : "5",
+        "count" : "512"
+      }, {
+        "item" : "28",
+        "count" : "512"
+      }, {
+        "item" : "25",
+        "count" : "512"
+      }, {
+        "item" : "11",
+        "count" : "512"
+      }, {
+        "item" : "41",
+        "count" : "512"
+      }, {
+        "item" : "21",
+        "count" : "512"
+      }, {
+        "item" : "31",
+        "count" : "512"
+      }, {
+        "item" : "44",
+        "count" : "512"
+      }, {
+        "item" : "23",
+        "count" : "512"
+      }, {
+        "item" : "26",
+        "count" : "512"
+      }, {
+        "item" : "2",
+        "count" : "512"
+      }, {
+        "item" : "24",
+        "count" : "512"
+      }, {
+        "item" : "46",
+        "count" : "512"
+      }, {
+        "item" : "38",
+        "count" : "512"
+      }, {
+        "item" : "32",
+        "count" : "512"
+      }, {
+        "item" : "30",
+        "count" : "512"
+      }, {
+        "item" : "47",
+        "count" : "512"
+      } ],
+      "not_null" : "20988",
+      "smallest" : "1",
+      "count" : "26620",
+      "cardinality" : "26620"
+    },
+    "format" : { }
+  }, {
+    "id" : 410956124,
+    "name" : "Month",
+    "dataTypeName" : "number",
+    "description" : "Month number calculated from the reported week ending date (Date field). Week ending dates falling before the fourth day of the month are assigned to the previous month. For example, a week ending date falling on February 1st, 2nd, or 3rd would correspond to “1” (January), since there are less than four days in the reported week that fall in February. Values range from 1 through 12, where 1 refers to January, 2 to February, etc.",
+    "fieldName" : "month",
+    "position" : 4,
+    "renderTypeName" : "number",
+    "tableColumnId" : 81634995,
+    "cachedContents" : {
+      "largest" : "12",
+      "non_null" : "26620",
+      "null" : "0",
+      "top" : [ {
+        "item" : "7",
+        "count" : "2308"
+      }, {
+        "item" : "1",
+        "count" : "2280"
+      }, {
+        "item" : "10",
+        "count" : "2264"
+      }, {
+        "item" : "5",
+        "count" : "2252"
+      }, {
+        "item" : "8",
+        "count" : "2248"
+      }, {
+        "item" : "3",
+        "count" : "2248"
+      }, {
+        "item" : "4",
+        "count" : "2224"
+      }, {
+        "item" : "9",
+        "count" : "2196"
+      }, {
+        "item" : "11",
+        "count" : "2196"
+      }, {
+        "item" : "6",
+        "count" : "2180"
+      }, {
+        "item" : "12",
+        "count" : "2164"
+      }, {
+        "item" : "2",
+        "count" : "2060"
+      } ],
+      "not_null" : "20988",
+      "smallest" : "1",
+      "count" : "26620",
+      "cardinality" : "26620"
+    },
+    "format" : { }
+  }, {
+    "id" : 410956125,
+    "name" : "Year",
+    "dataTypeName" : "number",
+    "description" : "Year number calculated from the reported week ending date (Date field). Week ending dates falling on or after January 4 correspond to the calendar year of the reported week. Week ending dates falling on or before January 3 correspond to the previous calendar year. For example, a week ending date falling on January 2, 2018 would be “2017.” Values range from 2003 to the present.",
+    "fieldName" : "year",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 81634996,
+    "cachedContents" : {
+      "largest" : "2026",
+      "non_null" : "26620",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2025",
+        "count" : "1484"
+      }, {
+        "item" : "2020",
+        "count" : "1484"
+      }, {
+        "item" : "2014",
+        "count" : "1484"
+      }, {
+        "item" : "2017",
+        "count" : "1456"
+      }, {
+        "item" : "2016",
+        "count" : "1456"
+      }, {
+        "item" : "2021",
+        "count" : "1456"
+      }, {
+        "item" : "2023",
+        "count" : "1456"
+      }, {
+        "item" : "2013",
+        "count" : "1456"
+      }, {
+        "item" : "2018",
+        "count" : "1456"
+      }, {
+        "item" : "2024",
+        "count" : "1456"
+      }, {
+        "item" : "2019",
+        "count" : "1456"
+      }, {
+        "item" : "2022",
+        "count" : "1456"
+      }, {
+        "item" : "2015",
+        "count" : "1456"
+      }, {
+        "item" : "2026",
+        "count" : "1344"
+      }, {
+        "item" : "2003",
+        "count" : "636"
+      }, {
+        "item" : "2008",
+        "count" : "636"
+      }, {
+        "item" : "2006",
+        "count" : "624"
+      }, {
+        "item" : "2012",
+        "count" : "624"
+      }, {
+        "item" : "2011",
+        "count" : "624"
+      }, {
+        "item" : "2010",
+        "count" : "624"
+      } ],
+      "not_null" : "20988",
+      "smallest" : "2003",
+      "count" : "26620",
+      "cardinality" : "26620"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 410956126,
+    "name" : "Commodity",
+    "dataTypeName" : "text",
+    "description" : "Grain type: \"Corn,\" \"Soybeans,\" \"Wheat,\" or \"Other.\" (Other includes oats, barley, sorghum, and rye.)",
+    "fieldName" : "commodity",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 70892035,
+    "cachedContents" : {
+      "largest" : "Wheat",
+      "non_null" : "26620",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Soybeans",
+        "count" : "6655"
+      }, {
+        "item" : "Corn",
+        "count" : "6655"
+      }, {
+        "item" : "Wheat",
+        "count" : "6655"
+      }, {
+        "item" : "Other Grain",
+        "count" : "6655"
+      } ],
+      "not_null" : "20988",
+      "smallest" : "Corn",
+      "count" : "26620",
+      "cardinality" : "26620"
+    },
+    "format" : { }
+  }, {
+    "id" : 410956127,
+    "name" : "Lock",
+    "dataTypeName" : "text",
+    "description" : "Location of three selected locks: Mississippi Locks 27 (\"Miss Locks 27\"); Ohio Olmsted Locks and Dam (\"Ohio Olmsted\"); and Arkansas River Lock 1 (\"Ark Lock 1\").",
+    "fieldName" : "lock",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 81413835,
+    "cachedContents" : {
+      "largest" : "OH Olmsted",
+      "non_null" : "26620",
+      "null" : "0",
+      "top" : [ {
+        "item" : "OH Olmsted",
+        "count" : "4996"
+      }, {
+        "item" : "MS Locks 27",
+        "count" : "4996"
+      }, {
+        "item" : "AK Lock 1",
+        "count" : "4996"
+      }, {
+        "item" : "IL La Grange",
+        "count" : "2908"
+      }, {
+        "item" : "MS Lock 25",
+        "count" : "2908"
+      }, {
+        "item" : "MS Lock 15",
+        "count" : "2908"
+      }, {
+        "item" : "MS Lock 26",
+        "count" : "2908"
+      } ],
+      "not_null" : "20988",
+      "smallest" : "AK Lock 1",
+      "count" : "26620",
+      "cardinality" : "26620"
+    },
+    "format" : { }
+  }, {
+    "id" : 410956128,
+    "name" : "Tons",
+    "dataTypeName" : "number",
+    "description" : "Value, indicating the amount of movement (measured in short tons).",
+    "fieldName" : "tons",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 70892037,
+    "cachedContents" : {
+      "largest" : "953441",
+      "non_null" : "26512",
+      "null" : "108",
+      "top" : [ {
+        "item" : "0",
+        "count" : "8413"
+      }, {
+        "item" : "1600",
+        "count" : "633"
+      }, {
+        "item" : "1500",
+        "count" : "396"
+      }, {
+        "item" : "3200",
+        "count" : "356"
+      }, {
+        "item" : "1400",
+        "count" : "291"
+      }, {
+        "item" : "4800",
+        "count" : "236"
+      }, {
+        "item" : "2800",
+        "count" : "196"
+      }, {
+        "item" : "3000",
+        "count" : "161"
+      }, {
+        "item" : "4200",
+        "count" : "149"
+      }, {
+        "item" : "7000",
+        "count" : "145"
+      }, {
+        "item" : "6400",
+        "count" : "140"
+      }, {
+        "item" : "3100",
+        "count" : "139"
+      }, {
+        "item" : "5600",
+        "count" : "136"
+      }, {
+        "item" : "11200",
+        "count" : "132"
+      }, {
+        "item" : "8400",
+        "count" : "125"
+      }, {
+        "item" : "1750",
+        "count" : "121"
+      }, {
+        "item" : "12600",
+        "count" : "120"
+      }, {
+        "item" : "4700",
+        "count" : "114"
+      }, {
+        "item" : "14000",
+        "count" : "107"
+      }, {
+        "item" : "4500",
+        "count" : "98"
+      } ],
+      "not_null" : "20774",
+      "smallest" : "0",
+      "count" : "26620",
+      "cardinality" : "26620"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "jsonQuery" : {
+      "order" : [ {
+        "columnFieldName" : "date",
+        "ascending" : false
+      } ]
+    },
+    "custom_fields" : {
+      "Publishing" : {
+        "Publishing Schedule" : "Weekly"
+      },
+      "Scope" : {
+        "Temporal Unit" : "Week",
+        "Geographic Coverage" : "Mississippi River System",
+        "Temporal Coverage" : "2003 to present."
+      }
+    },
+    "rowIdentifier" : 410956122,
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "ga9v-zrtn",
+    "displayName" : "Kranti Mulik",
+    "screenName" : "Kranti Mulik",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "query" : {
+    "orderBys" : [ {
+      "ascending" : false,
+      "expression" : {
+        "columnId" : 410956123,
+        "type" : "column"
+      }
+    } ]
+  },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "ga9v-zrtn",
+    "displayName" : "Kranti Mulik",
+    "screenName" : "Kranti Mulik",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "tags" : [ "volumes", "traffic", "movements", "barge" ],
+  "flags" : [ "default", "federated", "internalToPublicFederatedView", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

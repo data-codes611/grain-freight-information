@@ -1,0 +1,587 @@
+{
+  "id" : "x88w-atzp",
+  "name" : "Weekly On-Highway Diesel Fuel Prices",
+  "assetType" : "dataset",
+  "attribution" : "Energy Information Administration",
+  "attributionLink" : "https://www.eia.gov/petroleum/gasdiesel/",
+  "averageRating" : 0,
+  "category" : "Fuel",
+  "createdAt" : 1551195984,
+  "description" : "Weekly on-highway diesel prices (dollars per gallon) from the Department of Energy's Energy Information Administration. This data includes the average diesel fuel price for the U.S. and five Petroleum Administration for Defense Districts (PADDs) (including PADD subcomponents). There are ten variables in total: \"U.S.\"; \"East Coast\" (PADD1), broken out further by \"New England\" (PADD1A), \"Central Atlantic\" (PADD1B), and \"Lower Atlantic\" (PADD1C); \"Midwest\" (PADD2); \"Gulf Coast\" (PADD3); \"Rocky Mountain\" (PADD4); and \"West Coast\" (PADD5), broken out further by \"West Coast excluding California\" and \"California.\" See link below for the states included in each region.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "domainCName" : "agtransport.usda.gov",
+  "downloadCount" : 6352,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1574785678,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 31629795,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1559576642,
+  "publicationGroup" : 15994420,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1796777013,
+  "rowsUpdatedBy" : "xrrb-7i7w",
+  "tableId" : 16243980,
+  "totalTimesRated" : 0,
+  "viewCount" : 55020,
+  "viewLastModified" : 1796777009,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1729605039,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 6588601,
+    "submissionObject" : "revision",
+    "submissionOutcome" : "update_published_asset",
+    "submittedAt" : 1729604960,
+    "targetAudience" : "public",
+    "workflowId" : 531,
+    "reviewer" : {
+      "id" : "aiqt-4thn",
+      "displayName" : "Jesse Gastelle"
+    },
+    "submissionDetails" : {
+      "id" : 326
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1729605061,
+      "failureCount" : 1,
+      "startedAt" : 1729605061,
+      "status" : "failure"
+    },
+    "submitter" : {
+      "id" : "aiqt-4thn",
+      "displayName" : "Jesse Gastelle"
+    }
+  }, {
+    "reviewedAt" : 1558043720,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 638963,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1558043689,
+    "targetAudience" : "public",
+    "workflowId" : 531,
+    "reviewer" : {
+      "id" : "hnmi-8jer",
+      "displayName" : "Adam"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1558043721,
+      "failureCount" : 0,
+      "startedAt" : 1558043720,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "hnmi-8jer",
+      "displayName" : "Adam"
+    }
+  }, {
+    "message" : "The `strict_permissions` flag must be on to enable internal approvals.",
+    "state" : "unsubmittable",
+    "targetAudience" : "internal",
+    "workflowId" : 4623
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 411317440,
+    "name" : "Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "Week ending date (Mondays), ranging from 1994 to the present.",
+    "fieldName" : "date",
+    "position" : 2,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 77307913,
+    "cachedContents" : {
+      "largest" : "2026-12-07T00:00:00.000",
+      "non_null" : "17298",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2020-02-17T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2015-07-13T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2022-10-31T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2015-05-04T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2013-08-05T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2015-05-11T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2016-08-08T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2013-11-18T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2016-07-25T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2025-06-16T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2017-05-22T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2016-10-24T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2012-11-26T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2018-01-22T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2017-03-27T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2019-04-22T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2023-02-27T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2021-03-08T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2020-01-13T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2017-07-24T00:00:00.000",
+        "count" : "11"
+      } ],
+      "not_null" : "13261",
+      "smallest" : "1994-03-21T00:00:00.000",
+      "count" : "17298",
+      "cardinality" : "17298"
+    },
+    "format" : {
+      "view" : "date"
+    }
+  }, {
+    "id" : 411317445,
+    "name" : "Week",
+    "dataTypeName" : "number",
+    "description" : "Week number calculated from the reported week ending date (Date field). Week 1 is the first week of the year with a week ending date falling on or after January 4. In other words, it is the first reported week of data which includes four days in the new year. Values range from 1 to 52 or 53, depending on the year.",
+    "fieldName" : "week",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 81850617,
+    "cachedContents" : {
+      "largest" : "53",
+      "non_null" : "17298",
+      "null" : "0",
+      "top" : [ {
+        "item" : "49",
+        "count" : "336"
+      }, {
+        "item" : "43",
+        "count" : "335"
+      }, {
+        "item" : "40",
+        "count" : "335"
+      }, {
+        "item" : "45",
+        "count" : "335"
+      }, {
+        "item" : "48",
+        "count" : "335"
+      }, {
+        "item" : "26",
+        "count" : "335"
+      }, {
+        "item" : "35",
+        "count" : "335"
+      }, {
+        "item" : "41",
+        "count" : "335"
+      }, {
+        "item" : "36",
+        "count" : "335"
+      }, {
+        "item" : "31",
+        "count" : "335"
+      }, {
+        "item" : "44",
+        "count" : "335"
+      }, {
+        "item" : "28",
+        "count" : "335"
+      }, {
+        "item" : "33",
+        "count" : "335"
+      }, {
+        "item" : "29",
+        "count" : "335"
+      }, {
+        "item" : "47",
+        "count" : "335"
+      }, {
+        "item" : "46",
+        "count" : "335"
+      }, {
+        "item" : "38",
+        "count" : "335"
+      }, {
+        "item" : "32",
+        "count" : "335"
+      }, {
+        "item" : "30",
+        "count" : "335"
+      }, {
+        "item" : "42",
+        "count" : "335"
+      } ],
+      "not_null" : "13261",
+      "smallest" : "1",
+      "count" : "17298",
+      "cardinality" : "17298"
+    },
+    "format" : { }
+  }, {
+    "id" : 411317442,
+    "name" : "Month",
+    "dataTypeName" : "number",
+    "description" : "Month number calculated from the reported week ending date (Date field). Week ending dates falling before the fourth day of the month are assigned to the previous month. For example, a week ending date falling on February 1st, 2nd, or 3rd would correspond to “1” (January), since there are less than four days in the reported week that fall in February. Values range from 1 through 12, where 1 refers to January, 2 to February, etc.",
+    "fieldName" : "month",
+    "position" : 4,
+    "renderTypeName" : "number",
+    "tableColumnId" : 78972892,
+    "cachedContents" : {
+      "largest" : "12",
+      "non_null" : "17298",
+      "null" : "0",
+      "top" : [ {
+        "item" : "10",
+        "count" : "1486"
+      }, {
+        "item" : "8",
+        "count" : "1484"
+      }, {
+        "item" : "7",
+        "count" : "1482"
+      }, {
+        "item" : "5",
+        "count" : "1482"
+      }, {
+        "item" : "3",
+        "count" : "1452"
+      }, {
+        "item" : "12",
+        "count" : "1449"
+      }, {
+        "item" : "1",
+        "count" : "1444"
+      }, {
+        "item" : "9",
+        "count" : "1437"
+      }, {
+        "item" : "11",
+        "count" : "1432"
+      }, {
+        "item" : "6",
+        "count" : "1427"
+      }, {
+        "item" : "4",
+        "count" : "1413"
+      }, {
+        "item" : "2",
+        "count" : "1310"
+      } ],
+      "not_null" : "13261",
+      "smallest" : "1",
+      "count" : "17298",
+      "cardinality" : "17298"
+    },
+    "format" : { }
+  }, {
+    "id" : 411317441,
+    "name" : "Year",
+    "dataTypeName" : "number",
+    "description" : "Year number calculated from the reported week ending date (Date field). Week ending dates falling on or after January 4 correspond to the calendar year of the reported week. Week ending dates falling on or before January 3 correspond to the previous calendar year. For example, a week ending date falling on January 2, 2018 would be “2017.” Values range from 1994 to the present.",
+    "fieldName" : "year",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 79334911,
+    "cachedContents" : {
+      "largest" : "2026",
+      "non_null" : "17298",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2021",
+        "count" : "583"
+      }, {
+        "item" : "2016",
+        "count" : "583"
+      }, {
+        "item" : "2025",
+        "count" : "572"
+      }, {
+        "item" : "2020",
+        "count" : "572"
+      }, {
+        "item" : "2024",
+        "count" : "572"
+      }, {
+        "item" : "2014",
+        "count" : "572"
+      }, {
+        "item" : "2019",
+        "count" : "572"
+      }, {
+        "item" : "2022",
+        "count" : "572"
+      }, {
+        "item" : "2023",
+        "count" : "572"
+      }, {
+        "item" : "2013",
+        "count" : "572"
+      }, {
+        "item" : "2017",
+        "count" : "572"
+      }, {
+        "item" : "2012",
+        "count" : "572"
+      }, {
+        "item" : "2018",
+        "count" : "572"
+      }, {
+        "item" : "2015",
+        "count" : "572"
+      }, {
+        "item" : "2026",
+        "count" : "539"
+      }, {
+        "item" : "2004",
+        "count" : "530"
+      }, {
+        "item" : "1999",
+        "count" : "530"
+      }, {
+        "item" : "2010",
+        "count" : "530"
+      }, {
+        "item" : "2011",
+        "count" : "524"
+      }, {
+        "item" : "2000",
+        "count" : "520"
+      } ],
+      "not_null" : "13261",
+      "smallest" : "1994",
+      "count" : "17298",
+      "cardinality" : "17298"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 411317443,
+    "name" : "Region",
+    "dataTypeName" : "text",
+    "description" : "Region as identified by the Energy Information Administration. Includes U.S.; East Coast (plus a further breakout: New England, Central Atlantic, Lower Atlantic); Midwest; Gulf Coast; Rocky Mountain; West Coast (plus a further breakout: West California less California, California).",
+    "fieldName" : "region",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 79334913,
+    "cachedContents" : {
+      "largest" : "West Coast exc California",
+      "non_null" : "17298",
+      "null" : "0",
+      "top" : [ {
+        "item" : "US",
+        "count" : "1708"
+      }, {
+        "item" : "West Coast",
+        "count" : "1708"
+      }, {
+        "item" : "Gulf Coast",
+        "count" : "1708"
+      }, {
+        "item" : "Midwest",
+        "count" : "1708"
+      }, {
+        "item" : "East Coast",
+        "count" : "1708"
+      }, {
+        "item" : "Rocky Mountains",
+        "count" : "1708"
+      }, {
+        "item" : "California",
+        "count" : "1641"
+      }, {
+        "item" : "New England",
+        "count" : "1542"
+      }, {
+        "item" : "Central Atlantic",
+        "count" : "1542"
+      }, {
+        "item" : "Lower Atlantic",
+        "count" : "1542"
+      }, {
+        "item" : "West Coast exc California",
+        "count" : "783"
+      } ],
+      "not_null" : "13261",
+      "smallest" : "California",
+      "count" : "17298",
+      "cardinality" : "17298"
+    },
+    "format" : { }
+  }, {
+    "id" : 411317444,
+    "name" : "Diesel Price",
+    "dataTypeName" : "number",
+    "description" : " Average regional diesel fuel price (in dollars per gallon).",
+    "fieldName" : "diesel_price",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 79334914,
+    "cachedContents" : {
+      "largest" : "8.246",
+      "non_null" : "17298",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1.094",
+        "count" : "22"
+      }, {
+        "item" : "1.106",
+        "count" : "20"
+      }, {
+        "item" : "1.12",
+        "count" : "18"
+      }, {
+        "item" : "1.117",
+        "count" : "18"
+      }, {
+        "item" : "1.124",
+        "count" : "17"
+      }, {
+        "item" : "1.112",
+        "count" : "17"
+      }, {
+        "item" : "3.886",
+        "count" : "17"
+      }, {
+        "item" : "3.908",
+        "count" : "17"
+      }, {
+        "item" : "1.107",
+        "count" : "16"
+      }, {
+        "item" : "1.126",
+        "count" : "16"
+      }, {
+        "item" : "2.924",
+        "count" : "16"
+      }, {
+        "item" : "1.32",
+        "count" : "15"
+      }, {
+        "item" : "1.088",
+        "count" : "15"
+      }, {
+        "item" : "1.148",
+        "count" : "14"
+      }, {
+        "item" : "1.135",
+        "count" : "14"
+      }, {
+        "item" : "1.101",
+        "count" : "14"
+      }, {
+        "item" : "1.22",
+        "count" : "14"
+      }, {
+        "item" : "1.122",
+        "count" : "14"
+      }, {
+        "item" : "3.974",
+        "count" : "14"
+      }, {
+        "item" : "1.078",
+        "count" : "14"
+      } ],
+      "not_null" : "13261",
+      "smallest" : "0.916",
+      "count" : "17298",
+      "cardinality" : "17298"
+    },
+    "format" : {
+      "precisionStyle" : "currency",
+      "precision" : "3"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "jsonQuery" : {
+      "order" : [ {
+        "columnFieldName" : "date",
+        "ascending" : false
+      } ]
+    },
+    "custom_fields" : {
+      "Publishing" : {
+        "Publishing Schedule" : "Weekly"
+      },
+      "Scope" : {
+        "Temporal Unit" : "Week"
+      },
+      "Related Information" : {
+        "Links" : "https://www.eia.gov/petroleum/gasdiesel/diesel_map.php"
+      }
+    },
+    "rowIdentifier" : 411317439,
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "ga9v-zrtn",
+    "displayName" : "Kranti Mulik",
+    "screenName" : "Kranti Mulik",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "query" : {
+    "orderBys" : [ {
+      "ascending" : false,
+      "expression" : {
+        "columnId" : 411317440,
+        "type" : "column"
+      }
+    } ]
+  },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "ga9v-zrtn",
+    "displayName" : "Kranti Mulik",
+    "screenName" : "Kranti Mulik",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "tags" : [ "fuel", "eia", "truck", "diesel", "highway", "prices" ],
+  "flags" : [ "default", "federated", "internalToPublicFederatedView", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

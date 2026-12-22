@@ -1,0 +1,397 @@
+{
+  "f1_month_offsets": {
+    "1": 8379
+  },
+  "f3_month_offsets": {
+    "3": 8379
+  },
+  "invalid_negative_count_records": [
+    {
+      "date": "2015-04-25 00:00:00",
+      "week": 16,
+      "month": 4,
+      "year": 2015,
+      "lock": "Miss Locks 27",
+      "direction": "Down",
+      "type": "Non-Grain, Loaded",
+      "barge_count": -317.0
+    },
+    {
+      "date": "2015-06-20 00:00:00",
+      "week": 24,
+      "month": 6,
+      "year": 2015,
+      "lock": "Miss Locks 27",
+      "direction": "Down",
+      "type": "Non-Grain, Loaded",
+      "barge_count": -288.0
+    },
+    {
+      "date": "2023-10-21 00:00:00",
+      "week": 42,
+      "month": 10,
+      "year": 2023,
+      "lock": "Ohio Olmsted",
+      "direction": "Down",
+      "type": "Non-Grain, Loaded",
+      "barge_count": -283.0
+    },
+    {
+      "date": "2023-10-21 00:00:00",
+      "week": 42,
+      "month": 10,
+      "year": 2023,
+      "lock": "Ohio Olmsted",
+      "direction": "Up",
+      "type": "Loaded",
+      "barge_count": -243.0
+    }
+  ],
+  "flow_types": "{('Down', 'Empty'): 3333, ('Down', 'Grain, Loaded'): 3306, ('Down', 'Loaded'): 27, ('Down', 'Non-Grain, Loaded'): 3306, ('Up', 'Empty'): 3333, ('Up', 'Loaded'): 3333}",
+  "hydrology": [
+    {
+      "site": "07010000",
+      "parameter": "00060",
+      "description": "Discharge, cubic feet per second",
+      "n": 8377,
+      "min": "2004-01-01 00:00:00",
+      "max": "2026-12-08 00:00:00"
+    },
+    {
+      "site": "07010000",
+      "parameter": "00065",
+      "description": "Gage height, feet",
+      "n": 8285,
+      "min": "2004-01-01 00:00:00",
+      "max": "2026-12-08 00:00:00"
+    },
+    {
+      "site": "07032000",
+      "parameter": "00060",
+      "description": "Discharge, cubic feet per second",
+      "n": 4452,
+      "min": "2014-10-01 00:00:00",
+      "max": "2026-12-08 00:00:00"
+    }
+  ],
+  "f1_excluded_delivery_started": 735,
+  "f3_excluded_delivery_started": 0,
+  "rows": [
+    {
+      "horizon": 1,
+      "split": "test",
+      "location": "Cairo-Memphis",
+      "n": 321
+    },
+    {
+      "horizon": 1,
+      "split": "test",
+      "location": "Cincinnati",
+      "n": 321
+    },
+    {
+      "horizon": 1,
+      "split": "test",
+      "location": "Lower Illinois",
+      "n": 305
+    },
+    {
+      "horizon": 1,
+      "split": "test",
+      "location": "Lower Ohio",
+      "n": 321
+    },
+    {
+      "horizon": 1,
+      "split": "test",
+      "location": "Mid-Mississippi",
+      "n": 224
+    },
+    {
+      "horizon": 1,
+      "split": "test",
+      "location": "St. Louis",
+      "n": 321
+    },
+    {
+      "horizon": 1,
+      "split": "test",
+      "location": "Twin Cities",
+      "n": 198
+    },
+    {
+      "horizon": 1,
+      "split": "train",
+      "location": "Cairo-Memphis",
+      "n": 468
+    },
+    {
+      "horizon": 1,
+      "split": "train",
+      "location": "Cincinnati",
+      "n": 469
+    },
+    {
+      "horizon": 1,
+      "split": "train",
+      "location": "Lower Illinois",
+      "n": 463
+    },
+    {
+      "horizon": 1,
+      "split": "train",
+      "location": "Lower Ohio",
+      "n": 469
+    },
+    {
+      "horizon": 1,
+      "split": "train",
+      "location": "Mid-Mississippi",
+      "n": 297
+    },
+    {
+      "horizon": 1,
+      "split": "train",
+      "location": "St. Louis",
+      "n": 466
+    },
+    {
+      "horizon": 1,
+      "split": "train",
+      "location": "Twin Cities",
+      "n": 260
+    },
+    {
+      "horizon": 1,
+      "split": "validation",
+      "location": "Cairo-Memphis",
+      "n": 186
+    },
+    {
+      "horizon": 1,
+      "split": "validation",
+      "location": "Cincinnati",
+      "n": 185
+    },
+    {
+      "horizon": 1,
+      "split": "validation",
+      "location": "Lower Illinois",
+      "n": 178
+    },
+    {
+      "horizon": 1,
+      "split": "validation",
+      "location": "Lower Ohio",
+      "n": 185
+    },
+    {
+      "horizon": 1,
+      "split": "validation",
+      "location": "Mid-Mississippi",
+      "n": 109
+    },
+    {
+      "horizon": 1,
+      "split": "validation",
+      "location": "St. Louis",
+      "n": 176
+    },
+    {
+      "horizon": 1,
+      "split": "validation",
+      "location": "Twin Cities",
+      "n": 102
+    },
+    {
+      "horizon": 3,
+      "split": "test",
+      "location": "Cairo-Memphis",
+      "n": 347
+    },
+    {
+      "horizon": 3,
+      "split": "test",
+      "location": "Cincinnati",
+      "n": 347
+    },
+    {
+      "horizon": 3,
+      "split": "test",
+      "location": "Lower Illinois",
+      "n": 321
+    },
+    {
+      "horizon": 3,
+      "split": "test",
+      "location": "Lower Ohio",
+      "n": 347
+    },
+    {
+      "horizon": 3,
+      "split": "test",
+      "location": "Mid-Mississippi",
+      "n": 194
+    },
+    {
+      "horizon": 3,
+      "split": "test",
+      "location": "St. Louis",
+      "n": 347
+    },
+    {
+      "horizon": 3,
+      "split": "test",
+      "location": "Twin Cities",
+      "n": 162
+    },
+    {
+      "horizon": 3,
+      "split": "train",
+      "location": "Cairo-Memphis",
+      "n": 519
+    },
+    {
+      "horizon": 3,
+      "split": "train",
+      "location": "Cincinnati",
+      "n": 520
+    },
+    {
+      "horizon": 3,
+      "split": "train",
+      "location": "Lower Illinois",
+      "n": 516
+    },
+    {
+      "horizon": 3,
+      "split": "train",
+      "location": "Lower Ohio",
+      "n": 520
+    },
+    {
+      "horizon": 3,
+      "split": "train",
+      "location": "Mid-Mississippi",
+      "n": 248
+    },
+    {
+      "horizon": 3,
+      "split": "train",
+      "location": "St. Louis",
+      "n": 520
+    },
+    {
+      "horizon": 3,
+      "split": "train",
+      "location": "Twin Cities",
+      "n": 206
+    },
+    {
+      "horizon": 3,
+      "split": "validation",
+      "location": "Cairo-Memphis",
+      "n": 208
+    },
+    {
+      "horizon": 3,
+      "split": "validation",
+      "location": "Cincinnati",
+      "n": 205
+    },
+    {
+      "horizon": 3,
+      "split": "validation",
+      "location": "Lower Illinois",
+      "n": 200
+    },
+    {
+      "horizon": 3,
+      "split": "validation",
+      "location": "Lower Ohio",
+      "n": 205
+    },
+    {
+      "horizon": 3,
+      "split": "validation",
+      "location": "Mid-Mississippi",
+      "n": 87
+    },
+    {
+      "horizon": 3,
+      "split": "validation",
+      "location": "St. Louis",
+      "n": 195
+    },
+    {
+      "horizon": 3,
+      "split": "validation",
+      "location": "Twin Cities",
+      "n": 78
+    }
+  ],
+  "missing": {
+    "log_spot": 0.0,
+    "f1_spot": 0.0016239038648911985,
+    "f3_spot": 0.027525170509905814,
+    "term_slope": 0.029149074374797013,
+    "spot_change_1": 0.01079896070152647,
+    "spot_change_4": 0.03199090613835661,
+    "spot_change_13": 0.08436180578109775,
+    "spot_change_52": 0.017456966547580385,
+    "spot_lag_1": 0.01079896070152647,
+    "spot_lag_4": 0.03199090613835661,
+    "sin1": 0.0,
+    "cos1": 0.0,
+    "sin2": 0.0,
+    "cos2": 0.0,
+    "days_to_delivery": 0.0,
+    "log_forward": 0.0,
+    "market_Cairo-Memphis": 0.0,
+    "market_Cincinnati": 0.0,
+    "market_Lower Illinois": 0.0,
+    "market_Lower Ohio": 0.0,
+    "market_Mid-Mississippi": 0.0,
+    "market_St. Louis": 0.0,
+    "market_Twin Cities": 0.0,
+    "flow_ark_down_grain_loaded_log": 0.0011367327054238388,
+    "flow_ark_down_loaded_log": 1.0,
+    "flow_ark_down_non-grain_loaded_log": 0.0011367327054238388,
+    "flow_ark_up_loaded_log": 0.0,
+    "flow_miss_down_grain_loaded_log": 0.0,
+    "flow_miss_down_loaded_log": 1.0,
+    "flow_miss_down_non-grain_loaded_log": 0.0015427086716466385,
+    "flow_miss_up_loaded_log": 0.0,
+    "flow_ohio_down_grain_loaded_log": 0.0,
+    "flow_ohio_down_loaded_log": 1.0,
+    "flow_ohio_down_non-grain_loaded_log": 0.003247807729782397,
+    "flow_ohio_up_loaded_log": 0.003247807729782397,
+    "flow_tons_ark": 0.0,
+    "flow_tons_miss": 0.0,
+    "flow_tons_ohio": 0.0,
+    "fuel_diesel_price": 0.0,
+    "hydro_river_07010000_00060": 0.0,
+    "hydro_river_07010000_00065": 0.012422864566417668,
+    "hydro_river_07032000_00060": 0.4235953231568691,
+    "hydro_river_07010000_00060_change7": 0.0,
+    "hydro_river_07010000_00065_change7": 0.02314063007469958,
+    "hydro_river_07032000_00060_change7": 0.4245696654758038,
+    "empty_ark_up_empty_log": 0.0,
+    "empty_ark_up_empty_change4": 0.0,
+    "empty_ark_up_empty_anomaly13": 0.0,
+    "empty_ark_up_empty_lag2": 0.0,
+    "empty_ark_up_empty_lag8": 0.0,
+    "empty_miss_up_empty_log": 0.0,
+    "empty_miss_up_empty_change4": 0.0,
+    "empty_miss_up_empty_anomaly13": 0.0,
+    "empty_miss_up_empty_lag2": 0.0,
+    "empty_miss_up_empty_lag8": 0.0,
+    "empty_ohio_up_empty_log": 0.0,
+    "empty_ohio_up_empty_change4": 0.0,
+    "empty_ohio_up_empty_anomaly13": 0.0,
+    "empty_ohio_up_empty_lag2": 0.0,
+    "empty_ohio_up_empty_lag8": 0.0
+  },
+  "total_panel_rows": 12316,
+  "memory_mb": 11.585353
+}

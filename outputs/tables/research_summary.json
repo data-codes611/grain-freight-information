@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-12",
+  "status": "mechanism_verified_under_model_assumptions; stable_incremental_public_signal_value_not_established",
+  "primary_results": [
+    {
+      "horizon": 1,
+      "family": "hgb",
+      "variant": "base",
+      "n": 321,
+      "mae_dollar": 4.265640843997294,
+      "cost": 18.170144131836445,
+      "cvar90": 41.76211111714954
+    },
+    {
+      "horizon": 1,
+      "family": "hgb",
+      "variant": "full",
+      "n": 321,
+      "mae_dollar": 4.220485066361408,
+      "cost": 17.948238267570094,
+      "cvar90": 39.78106159280374
+    },
+    {
+      "horizon": 1,
+      "family": "ridge",
+      "variant": "base",
+      "n": 321,
+      "mae_dollar": 3.7506188694461993,
+      "cost": 17.631236489084113,
+      "cvar90": 36.27762849448598
+    },
+    {
+      "horizon": 1,
+      "family": "ridge",
+      "variant": "full",
+      "n": 321,
+      "mae_dollar": 3.74619961904612,
+      "cost": 17.866062299014022,
+      "cvar90": 37.86099289785047
+    },
+    {
+      "horizon": 3,
+      "family": "hgb",
+      "variant": "base",
+      "n": 347,
+      "mae_dollar": 5.590444613023999,
+      "cost": 16.792316958004324,
+      "cvar90": 29.622284650504323
+    },
+    {
+      "horizon": 3,
+      "family": "hgb",
+      "variant": "full",
+      "n": 347,
+      "mae_dollar": 5.874218588006215,
+      "cost": 17.298479294265128,
+      "cvar90": 31.487279144546115
+    },
+    {
+      "horizon": 3,
+      "family": "ridge",
+      "variant": "base",
+      "n": 347,
+      "mae_dollar": 4.93597648121181,
+      "cost": 16.729963876923634,
+      "cvar90": 28.71523996850144
+    },
+    {
+      "horizon": 3,
+      "family": "ridge",
+      "variant": "full",
+      "n": 347,
+      "mae_dollar": 4.977034741194621,
+      "cost": 16.829403452623918,
+      "cvar90": 28.78128479420749
+    }
+  ],
+  "paired_cost_differences": [
+    {
+      "horizon": 1,
+      "family": "hgb",
+      "full_minus_base": -0.2219058642663551,
+      "ci_low": -0.6501061042260247,
+      "ci_high": 0.0451794477202366
+    },
+    {
+      "horizon": 1,
+      "family": "ridge",
+      "full_minus_base": 0.2348258099299065,
+      "ci_low": -0.0522946728050342,
+      "ci_high": 0.624517647014013
+    },
+    {
+      "horizon": 3,
+      "family": "hgb",
+      "full_minus_base": 0.506162336260807,
+      "ci_low": 0.1281202633122838,
+      "ci_high": 0.9193794709635326
+    },
+    {
+      "horizon": 3,
+      "family": "ridge",
+      "full_minus_base": 0.0994395757002882,
+      "ci_low": -0.0050972596905596,
+      "ci_high": 0.2382614488453434
+    }
+  ],
+  "data_mb": 6.634369,
+  "theory_cases": 720,
+  "source_checks": 9
+}

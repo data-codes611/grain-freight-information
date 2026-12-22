@@ -1,0 +1,23 @@
+[
+  {
+    "file": "GTR10132022.pdf",
+    "url": "https://www.ams.usda.gov/sites/default/files/media/GTR10132022.pdf",
+    "page": 11,
+    "bytes": 1391831,
+    "sha256": "793066f847428e3e54739180b9cfdb09df00230773d83058386f28e0ecf80055"
+  },
+  {
+    "file": "GTR08212025.pdf",
+    "url": "https://www.ams.usda.gov/sites/default/files/media/GTR08212025.pdf",
+    "page": 17,
+    "bytes": 6100136,
+    "sha256": "a46100c16488b6e29e6f2787ef4657b0108d160e1663c6f587fd883d73448857"
+  },
+  {
+    "file": "GTR11192026.pdf",
+    "url": "https://www.ams.usda.gov/sites/default/files/media/GTR11192026.pdf",
+    "page": 17,
+    "bytes": 4248033,
+    "sha256": "8d910ee1f52dafeb3f29e6713bc48e06629c8264a6ab2e172b84b2250171426f"
+  }
+]
